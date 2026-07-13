@@ -1,8 +1,8 @@
 # TEAM 9
 # Translator Assignment Recommendation System (TARS)
 
-![UI](https://github.com/EricPrz/Translator-Assignment-Recommendation-System/tree/main/report/UI.png)
-![Results](https://github.com/EricPrz/Translator-Assignment-Recommendation-System/tree/main/report/Results.png)
+![UI](https://raw.githubusercontent.com/EricPrz/Translator-Assignment-Recommendation-System/tree/main/report/UI.png)
+![Results](https://raw.githubusercontent.com/EricPrz/Translator-Assignment-Recommendation-System/tree/main/report/Results.png)
 
 ---
 
